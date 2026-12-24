@@ -1,5 +1,5 @@
  * Hao Sun#, Wencheng Wang, <strong><u>Qibing Qin</u></strong>*, and Lei Huang. Robust Memory-guided Hashing for Cross-modal Retrieval with Noisy Labels. The Fifteenth International Conference on Learning Representations, 2027, 1-34.（CCF-A类会议, 人工智能领域顶级会议）[[PDF]](https://openreview.net/pdf?id=CwnWJy2XZr)
- * 
+
 * Mengjiao Si#, Yadong Huo, <strong><u>Qibing Qin</u></strong>*,Wenfeng Zhang, Lei Huang. Robust Retrospective Hashing for Image Retrieval with Noisy Labels. Proceedings of the AAAI Conference on Artificial Intelligence, 2027. (CCF-A/CAAI-A类会议, 人工智能领域顶级学术会议) [[Code]](https://github.com/QinLab-WFU/RRHNL)
 
 * Mengjiao Si#, Yadong Huo, <strong><u>Qibing Qin</u></strong>*,Wenfeng Zhang, Lei Huang. Deep Uncertainty-aware Hashing via Adaptive Supervision for Image Retrieval with Noisy Labels. Proceedings of the AAAI Conference on Artificial Intelligence, 2027. (CCF-A/CAAI-A类会议, 人工智能领域顶级学术会议) [[Code]](https://github.com/QinLab-WFU/DUaH)
